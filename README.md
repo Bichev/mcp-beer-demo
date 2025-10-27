@@ -23,6 +23,23 @@ A beautiful, responsive React application for displaying marketing campaigns for
 - **Smooth Animations** and transitions
 - **Modern UI** with Tailwind CSS
 
+## 📸 Screenshots
+
+### Full Dashboard View
+The complete campaign dashboard showing all 5 marketing campaigns with budget summary, filters, and campaign cards.
+
+![Full Dashboard](screenshots/full-dashboard.png)
+
+### Active Campaigns Filter
+Smart filtering in action - showing only active campaigns with real-time budget recalculation.
+
+![Active Campaigns](screenshots/active-campaigns.png)
+
+### Mobile Responsive Design
+Fully responsive design that works beautifully on mobile devices with stacked layout and touch-friendly interactions.
+
+![Mobile View](screenshots/mobile-view.png)
+
 ## 🚀 Quick Start
 
 ### Prerequisites
